@@ -22,8 +22,8 @@
     },
     skills: {
       keywords: [
-        'skill', 'skills', 'kotlin', 'compose', 'jetpack', 'android', 'architecture', 'mvvm', 'technical',
-        'stack', 'expertise', 'competenc',
+        'skill', 'skills', 'kotlin', 'compose', 'jetpack', 'android', 'architecture', 'architect', 'mvvm', 'mvi',
+        'kmp', 'multiplatform', 'technical', 'stack', 'expertise', 'competenc',
       ],
       weight: 1,
     },

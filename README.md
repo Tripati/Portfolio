@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio site for **Tripaty Kumar Sahu** — Engineering Manager, Mobile (Native Android).
+Personal portfolio site for **Tripaty Kumar Sahu** — Android Technical Architect (Mobile).
 
 **Live site:** [tripati.github.io/Portfolio](https://tripati.github.io/Portfolio/)
 
@@ -14,7 +14,7 @@ Personal portfolio site for **Tripaty Kumar Sahu** — Engineering Manager, Mobi
 - Light/dark theme toggle (dark by default)
 - Mobile navigation with slide-out menu
 - SEO metadata, Open Graph image, favicon, and JSON-LD Person schema
-- Privacy-friendly analytics via Plausible
+- Privacy-friendly analytics via Umami Cloud
 
 ## Structure
 
@@ -82,4 +82,4 @@ git push origin main
 ## Contact
 
 - Email: tripati1987@gmail.com
-- LinkedIn: [tripaty-kumar-sahu-07a8732b](https://www.linkedin.com/in/tripaty-kumar-sahu-07a8732b/)
+- LinkedIn: [tripaty-kumar-s-07a8732b](https://www.linkedin.com/in/tripaty-kumar-s-07a8732b/)
