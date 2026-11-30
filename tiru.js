@@ -401,9 +401,13 @@
     let html = `<p>Tripaty holds <strong>${(KB.certifications || []).length} certifications</strong>:</p><ul>`;
 
     (KB.certifications || []).forEach((cert) => {
-      html +=
-        `<li><a href="${cert.url}" target="_blank" rel="noopener noreferrer" class="tiru-link">` +
-        `<strong>${cert.name}</strong></a> — ${cert.issuer} (${cert.date})</li>`;
+      if (cert.url) {
+        html +=
+          `<li><a href="${cert.url}" target="_blank" rel="noopener noreferrer" class="tiru-link">` +
+          `<strong>${cert.name}</strong></a> — ${cert.issuer} (${cert.date})</li>`;
+      } else {
+        html += `<li><strong>${cert.name}</strong> — ${cert.issuer} (${cert.date})</li>`;
+      }
     });
 
     html += `</ul><p><a href="#certifications" class="tiru-link">View certifications &darr;</a></p>`;
@@ -478,10 +482,12 @@
   function renderLeadership() {
     const faqs = KB.faqs || {};
     const stats = KB.stats || {};
+    const direct = stats.directTeamSize ? `${stats.directTeamSize} direct Android` : `${stats.teamSize}`;
+    const extended = stats.teamSize ? ` / ${stats.teamSize} total` : '';
     return (
       `<p>${faqs.leadership || ''}</p>` +
-      `<p>At NTT DATA, Tripaty currently leads teams of <strong>8–10 Android engineers</strong> ` +
-      `across enterprise programs serving <strong>${stats.users.toLowerCase()}</strong> of users.</p>` +
+      `<p>At NTT DATA, Tripaty currently leads <strong>${direct}${extended}</strong> engineers ` +
+      `across enterprise programs serving <strong>${stats.users || 'large-scale user bases'}</strong>.</p>` +
       `<p><a href="#about" class="tiru-link">Read full profile &darr;</a></p>`
     );
   }

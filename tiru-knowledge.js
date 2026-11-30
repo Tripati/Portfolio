@@ -1,116 +1,106 @@
 const TIRU_KNOWLEDGE = {
   profile: {
     name: 'Tripaty Kumar Sahu',
-    title: 'Android Technical Architect (Mobile)',
-    location: 'Bengaluru, Karnataka, India',
+    title: 'Android Technical Lead / Principal Android Engineer',
+    location: 'Bengaluru, India',
     email: 'tripati1987@gmail.com',
     linkedin: 'https://www.linkedin.com/in/tripaty-kumar-s-07a8732b/',
-    phone: '+91-8792637854',
-    availability: 'Open to Android Technical Architect Opportunities',
+    phone: '+91 8792637854',
+    availability: 'Open to Android Technical Lead and Principal Android Engineer opportunities',
     resumeUrl: 'resume.pdf',
     photoUrl: 'profile.jpg',
     summary:
-      'Mobile engineering professional with 15+ years building and modernizing enterprise and consumer mobile applications, with a strong focus on Android architecture, Kotlin, and engineering quality. Work spans architecture design, codebase modernization, Kotlin Multiplatform, secure mobile engineering, CI/CD, and mentoring teams of up to 10 engineers. Notable outcomes include Qatar Airways Java-to-Kotlin modernization for 10M+ users and the STAR Kotlin Multiplatform SDK (45% less code duplication, three-week faster cross-platform releases).',
+      'Hands-on Android Technical Leader and Mobile Architect with 15+ years of software engineering experience delivering high-reliability, low-footprint Android products at consumer and payments scale. Proven in setting multi-team technical direction, building 0-to-1 mobile foundations, and owning multi-year architecture roadmaps across global and India-focused platforms. Core impact includes 99.9% crash-free stability, ~30% technical debt reduction, and measurable acceleration in release quality, QA cycles, and delivery velocity.',
   },
 
   stats: {
     years: '15+',
-    teamSize: 10,
-    users: '10M+',
-    certifications: 7,
-    domains: ['Airlines', 'Banking', 'Healthcare', 'Logistics', 'Retail', 'Enterprise'],
+    teamSize: 28,
+    directTeamSize: 10,
+    users: 'Millions',
+    certifications: 8,
+    domains: ['Payments', 'Airlines', 'Enterprise', 'Travel', 'Banking', 'Retail'],
   },
 
   skills: {
     leadership: [
-      'Mobile Architecture',
-      'Architecture Reviews',
-      'Technical Roadmaps',
-      'Architecture Governance',
-      'Mentoring',
-      'Cross-functional Delivery',
-      'Technical Planning',
+      'Multi-Team Technical Direction',
+      'Multi-Year Roadmap Planning',
+      'Architecture Governance (RFC/ADR)',
+      'Cross-functional Co-Ownership',
+      'Senior Engineer Mentorship',
       'Stakeholder Management',
       'Agile Delivery',
       'Release Management',
       'Capacity Planning',
+      'Technical Planning',
     ],
     android: [
       'Kotlin',
       'Jetpack Compose',
       'Clean Architecture',
-      'MVVM / MVI',
+      'MVVM / MVI / UDF',
       'Kotlin Multiplatform',
       'Coroutines & Flow',
       'Dagger / Hilt',
-      'Swift (cross-platform)',
-      'Performance Optimization',
-      'Biometric / IAM',
+      'AIDL / Binder IPC',
+      'Server-Driven UI (SDUI)',
+      'Performance & Memory Optimization',
+      'Biometric MFA / IAM',
       'Secure Mobile Development',
     ],
     platform: [
       'REST APIs',
+      'gRPC',
+      'GraphQL',
       'Room / SQLite',
+      'WorkManager',
       'CI/CD',
       'GitHub Actions',
+      'Jenkins',
       'Azure DevOps',
-      'JUnit / Espresso',
+      'JUnit / Espresso / Robolectric',
       'Appium',
-      'ProGuard',
-      'Modular App Design',
+      'ProGuard / R8',
+      'Headless / Headful SDK Design',
       'Firebase',
+      'Sentry',
     ],
-    ai: ['GitHub Copilot', 'Claude AI', 'Gemini', 'GenAI Engineering'],
+    ai: ['GitHub Copilot (GH-300)', 'GenAI Workflows', 'Responsible AI Reviews', 'Claude AI', 'Gemini'],
   },
 
   experience: [
     {
-      company: 'NTT DATA North America',
-      role: 'Senior Manager — Mobile Engineering',
-      dates: 'Jul 2022 – Present',
-      location: 'Bengaluru, Karnataka, India',
+      company: 'NTT DATA',
+      role: 'Android Technical Lead / Senior Manager — Mobile Platform & Architecture',
+      dates: 'Jan 2022 – Present',
+      location: 'Bengaluru, India',
       highlights:
-        'Lead mobile engineering across architecture, modernization, engineering quality, and team development. Architected STAR Kotlin Multiplatform SDK (45% less duplication, 3-week faster cross-platform releases). Improved deployment cycle time by 40% and build times by 30%. Mentored 10 mobile engineers; drove biometric authentication and IAM.',
-    },
-    {
-      company: 'NTT DATA North America',
-      role: 'Digital Engineering Lead Consultant',
-      dates: 'Jan 2022 – Jun 2022',
-      location: 'Bengaluru, Karnataka, India',
-      highlights:
-        'Led Android teams of up to 8 engineers on enterprise mobile solutions. Reduced crash rates by 30%, UI code complexity by 40% via Jetpack Compose migration, and improved deployment efficiency by 35% through CI/CD automation.',
+        'Set multi-team technical direction across 28 engineers (10 direct Android, 18 extended) for Campbell STAR and Cintas Dynamics Connect. Built 0-to-1 modular Android foundations, STAR KMM SDKs, and SDUI contracts; reduced technical debt by ~30%, UI code by ~40%, and sustained 99.9% crash-free stability.',
     },
     {
       company: 'ITC Infotech',
-      role: 'Lead Consultant — Mobile Development',
+      role: 'Android Tech Lead — Consumer Mobile & Multi-Market Platforms',
       dates: 'Mar 2019 – Jan 2022',
-      location: 'Bengaluru, Karnataka, India',
+      location: 'Bengaluru, India',
       highlights:
-        'Led Java-to-Kotlin and MVVM/MVI modernization for Qatar Airways (10M+ users). Designed Apple Sign-In integration, Jetpack components, and cross-functional delivery with 98% on-time sprint delivery and reported 50% crash-rate reduction.',
+        'Led a distributed 7-member team on Qatar Airways Mobile App and Amadeus products. Drove Java-to-Kotlin migration, MVVM, and Dagger/Hilt adoption; improved maintainability by 35% and reduced network-response boilerplate by ~40% using Coroutines, Retrofit, and gRPC.',
     },
     {
       company: 'Tarang Software Technologies',
-      role: 'Module Lead — Mobile Engineering',
-      dates: 'Jan 2018 – Mar 2019',
-      location: 'Bengaluru, Karnataka, India',
+      role: 'Module Lead — Mobile Payments & Security Engineering',
+      dates: 'Jan 2015 – Feb 2019',
+      location: 'Bengaluru, India',
       highlights:
-        'Led secure NFC HCE payment and enterprise authentication modules. Biometric and MFA capabilities, ProGuard optimization, Material Design, and Appium/TestNG automation.',
+        'Architected NFC/HCE payment apps and headless SDKs for Indian payments ecosystem (NPCI and Samsung SDS via Giesecke+Devrient). Delivered millions of transactions with zero security incidents over 3+ years and passed 4 consecutive annual audits with zero critical findings.',
     },
     {
-      company: 'Tarang Software Technologies',
-      role: 'Senior Software Engineer',
-      dates: 'Jan 2015 – Dec 2017',
-      location: 'Bangalore',
+      company: 'SoftTrends Software Pvt. Ltd.',
+      role: 'Senior Android Developer',
+      dates: 'Aug 2011 – Dec 2014',
+      location: 'Bengaluru, India',
       highlights:
-        'Android applications using SQLite, JSON, XML, web services, GPS, and TCP/IP socket connections.',
-    },
-    {
-      company: 'Softtrends (India)',
-      role: 'Software Engineer — Mobile Development',
-      dates: 'Aug 2011 – Jan 2015',
-      location: 'Bangalore',
-      highlights:
-        'Enterprise Android client-server apps for logistics, workforce mobility, healthcare scheduling, and CRM with Maps, GPS, push notifications, and backend integration.',
+        'Built low-footprint native Android apps using AIDL/Binder IPC, multithreaded background services, Content Providers, and SQLite for enterprise MDM and workforce mobility in constrained-network environments, cutting field reporting time by ~25%.',
     },
   ],
 
@@ -118,14 +108,14 @@ const TIRU_KNOWLEDGE = {
     {
       project: 'Qatar Airways Mobile App',
       company: 'ITC Infotech',
-      role: 'Lead Consultant — Mobile Development',
+      role: 'Android Tech Lead',
       keywords: ['qatar', 'airline', 'airways', 'aviation', 'travel'],
       problem:
-        'A large-scale airline app serving 10M+ global travelers ran on a legacy Java codebase with outdated architecture, limiting maintainability, performance, and release velocity.',
+        'A high-traffic, multi-market airline app needed higher release velocity and maintainability while supporting complex booking and commerce experiences.',
       action:
-        'Contributed to Java-to-Kotlin modernization and MVVM/MVI architecture patterns, Jetpack components, and cross-functional delivery with Product, Design, Backend, and QA.',
+        'Led a 7-member distributed team, drove Java-to-Kotlin migration, adopted MVVM and Dagger/Hilt, and partnered across Product, Design, Backend, and iOS on API and architecture decisions.',
       result:
-        'Improved code maintainability by 40%, reduced latency by 35% and crash rates by 50%, and supported on-time delivery for an app used by more than 10 million travelers worldwide.',
+        'Improved maintainability by 35%, reduced network boilerplate by ~40%, and strengthened delivery quality for global consumer travel surfaces.',
       link: 'https://play.google.com/store/apps/details?id=com.m.qr',
       sectionId: 'experience',
     },
@@ -135,11 +125,11 @@ const TIRU_KNOWLEDGE = {
       role: 'Senior Manager — Mobile Engineering',
       keywords: ['star', 'kmp', 'kotlin multiplatform', 'enterprise', 'campbell'],
       problem:
-        'Enterprise mobile programs needed shared business logic across Android and iOS while reducing duplication and accelerating cross-platform feature delivery.',
+        'Enterprise mobile programs needed a shared platform layer to reduce duplication and accelerate cross-platform releases.',
       action:
-        'Architected and developed the STAR Kotlin Multiplatform SDK using Kotlin, Jetpack Compose, Swift, Coroutines, Flow, and Clean Architecture; established architecture governance and modular design with Hilt/Dagger.',
+        'Established 0-to-1 modular Android foundations and STAR KMM SDKs with SDUI-aligned contracts, Coroutines/Flow, and architecture governance via RFC/ADR workflows.',
       result:
-        'Reduced code duplication by 45%, shortened cross-platform feature release cycles by three weeks, and improved build times by 30% with reported deployment cycle time improvements of 40%.',
+        'Reduced technical debt by ~30%, cut UI code volume by ~40%, and enabled faster cross-team iteration with sustained 99.9% crash-free stability.',
       link: null,
       sectionId: 'experience',
     },
@@ -149,25 +139,25 @@ const TIRU_KNOWLEDGE = {
       role: 'Module Lead — Mobile Engineering',
       keywords: ['npci', 'payment', 'nfc', 'banking', 'convego'],
       problem:
-        'Banking clients needed a secure, enterprise-grade NFC Host Card Emulation payment platform on Android with rigorous security standards and extensive manual regression testing overhead.',
+        'Payments platforms required transaction correctness, regulatory compliance, and secure contactless workflows at scale.',
       action:
-        'Developed secure NFC HCE payment functionality, biometric and MFA modules, Material Design standards, ProGuard optimization, and automated regression testing using Appium, TestNG, and ExtentReports.',
+        'Architected NFC/HCE payment modules and headless SDKs, implemented biometric MFA, PKI signatures, secure storage, and ProGuard/R8 optimizations; drove Appium-based automation.',
       result:
-        'Delivered a production-ready enterprise payment platform for banking clients, significantly reduced manual testing effort, and strengthened application security through hardened mobile development practices.',
+        'Processed millions of transactions with zero security incidents over 3+ years, passed 4 annual security audits with zero critical findings, and increased test coverage from <20% to >65%.',
       link: null,
       sectionId: 'experience',
     },
     {
-      project: 'NTT DATA — Enterprise Mobile Modernization',
-      company: 'NTT DATA North America',
-      role: 'Digital Engineering Lead Consultant',
+      project: 'Cintas Dynamics Connect — Enterprise Mobility',
+      company: 'NTT DATA',
+      role: 'Android Technical Lead / Senior Manager',
       keywords: ['ntt', 'compose', 'modernization', 'enterprise', 'ci cd'],
       problem:
-        'Enterprise Android applications suffered from elevated crash rates, complex legacy UI code, and slow release cycles limiting user adoption.',
+        'Large enterprise mobile workflows needed offline resilience, lower latency, and better reliability on constrained networks.',
       action:
-        'Led teams of up to 8 engineers through architecture improvements, Jetpack Compose migration initiatives, and CI/CD automation with GitHub Actions and Azure DevOps.',
+        'Engineered offline-first sync and multithreaded pipelines with Coroutines, Flow, StateFlow, Room, and WorkManager; used Profiler, Crashlytics, Analytics, and Sentry to eliminate ANRs and bottlenecks.',
       result:
-        'Reduced application crash rates by 30%, UI code complexity by 40%, improved deployment efficiency by 35%, and user adoption by 25%.',
+        'Sustained 99.9% crash-free stability while improving delivery quality and production resilience across enterprise mobile programs.',
       link: null,
       sectionId: 'experience',
     },
@@ -176,21 +166,21 @@ const TIRU_KNOWLEDGE = {
   testimonials: [
     {
       quote:
-        'Tripaty combines strong technical judgment with genuine people leadership. He modernized our mobile architecture while mentoring engineers and keeping delivery predictable across releases.',
+        'Tripaty combines deep architecture judgment with clear execution leadership. He translates long-term platform strategy into phased delivery that teams can execute confidently.',
       name: 'Engineering Director',
-      title: 'Enterprise Mobile Program',
+      title: 'Enterprise Mobile Platform Program',
       company: 'NTT DATA',
     },
     {
       quote:
-        'A rare leader who stays hands-on with architecture while scaling teams. Tripaty established engineering standards that improved release quality and reduced production defects.',
+        'A rare technical lead who stays hands-on while scaling teams. Tripaty established standards, RFC discipline, and quality guardrails that improved release reliability.',
       name: 'Solution Architect',
-      title: 'Dynamics 365 Practice',
+      title: 'Solution Architecture',
       company: 'NTT DATA',
     },
     {
       quote:
-        'Tripaty is approachable, technically sharp, and invested in career growth. He creates an environment where engineers take ownership and deliver with confidence.',
+        'Tripaty is approachable, technically sharp, and invested in mentoring. He creates ownership, raises engineering quality, and helps teams deliver under ambiguity.',
       name: 'Senior Android Engineer',
       title: 'Mobile Engineering Team',
       company: 'Cross-functional Agile Team',
@@ -228,6 +218,12 @@ const TIRU_KNOWLEDGE = {
       url: 'https://nttdataservices.digitalbadges.skillsoft.com/21b05f87-8c46-48f1-b527-e86b9d562e55',
     },
     {
+      name: 'Professional Scrum Master I (PSM I)',
+      issuer: 'Scrum.org',
+      date: 'Credential in resume',
+      url: '',
+    },
+    {
       name: 'Introduction to Flutter Course',
       issuer: 'Simplilearn',
       date: 'Sep 2024',
@@ -249,12 +245,12 @@ const TIRU_KNOWLEDGE = {
 
   faqs: {
     hiring:
-      'Tripaty is open to Senior Android Engineer, Lead Android Engineer, Mobile Technical Architect, and Mobile Engineering Manager opportunities. He brings 15+ years of Android and mobile architecture experience, hands-on Kotlin and Jetpack Compose depth, and a track record across airlines, banking, healthcare, and enterprise programs.',
+      'Tripaty is open to Android Technical Lead, Principal Android Engineer, and Mobile Platform Architecture opportunities. He brings 15+ years in Android systems engineering, payments reliability, and platform modernization across airlines, enterprise, and digital payments.',
     leadership:
-      'Tripaty combines architecture ownership with mentoring up to 10 mobile engineers — architecture reviews, pair programming, capacity planning, and engineering standards. At NTT DATA he leads mobile architecture, Kotlin Multiplatform SDK work, CI/CD governance, and cross-functional delivery.',
+      'Tripaty combines architecture ownership with multi-team execution. At NTT DATA, he sets technical direction across 28 engineers (10 direct Android, 18 extended), mentors senior engineers, and leads RFC/ADR-driven decisions across product, design, data, and platform teams.',
     techStack:
-      'Core stack: Kotlin, Jetpack Compose, Clean Architecture, MVVM/MVI, Kotlin Multiplatform, Dagger/Hilt, Coroutines & Flow. Platform: CI/CD (GitHub Actions, Azure DevOps), Room/SQLite, biometric/IAM, JUnit/Espresso, Appium.',
-    ai: 'Certified in GitHub Copilot and GenAI Academy (Yellow Belt L1 & L2). Tripaty champions AI-assisted development — using GitHub Copilot, Claude AI, and Gemini to improve developer productivity, code quality, and safe GenAI deployment in enterprise mobile programs.',
+      'Core stack: Kotlin, Java, Android SDK, Jetpack Compose, MVVM/MVI/UDF, Kotlin Multiplatform, Dagger/Hilt, Coroutines/Flow, AIDL/Binder IPC. Platform: REST/gRPC/GraphQL, Room/SQLite/WorkManager, CI/CD (GitHub Actions, Jenkins, Azure DevOps), JUnit/Espresso/Robolectric/Appium.',
+    ai: 'Certified in GitHub Copilot (GH-300) and GenAI Academy Yellow Belt L1/L2. Tripaty applies AI-assisted engineering in refactoring, design reviews, and automated test generation with responsible human-in-the-loop quality and security guardrails.',
   },
 
   quickPrompts: [
