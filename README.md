@@ -45,7 +45,7 @@ Resume and portfolio content lives in two places:
 
 When you update your resume, edit both files so the page and chatbot stay in sync. The hero availability badge reads from `TIRU_KNOWLEDGE.profile.availability` automatically.
 
-Replace `resume.pdf` with your full resume PDF when ready.
+Replace `resume.pdf` with your latest resume when ready.
 
 ## Analytics
 
